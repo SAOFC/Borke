@@ -6,7 +6,7 @@ local player = Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
 
 local screen = Instance.new("ScreenGui")
-screen.Name = "G.finn gay"
+screen.Name = "gabriel.finn gay"
 screen.ResetOnSpawn = false
 screen.Parent = playerGui
 
